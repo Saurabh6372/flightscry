@@ -1,0 +1,5 @@
+<resources>
+    <!-- Backpack components read their colours, fonts and shapes from the
+         Backpack theme, so the app theme extends Theme.Backpack. -->
+    <style name="Theme.Flightscry" parent="BpkTheme" />
+</resources>

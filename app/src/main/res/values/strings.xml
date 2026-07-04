@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Flightscry</string>
+    <string name="screen_title">Flightscry</string>
+    <string name="screen_subtitle">Your upcoming trip to the Hoen Archipelago</string>
+
+    <string name="flight_label">FLIGHT</string>
+    <string name="flight_number">SK 1234</string>
+    <string name="flight_details">Skyscanner Air · Direct · Boeing 787</string>
+
+    <string name="departure_label">DEPARTURE</string>
+    <string name="departure_airport">LHR</string>
+    <string name="departure_time">09:45</string>
+    <string name="departure_details">London Heathrow · Sat 11 Jul 2026 · Terminal 3</string>
+
+    <string name="arrival_label">ARRIVAL</string>
+    <string name="arrival_airport">HOE</string>
+    <string name="arrival_time">18:30</string>
+    <string name="arrival_details">Hoen Archipelago Intl · Sat 11 Jul 2026 · local time</string>
+</resources>
